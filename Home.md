@@ -21,7 +21,7 @@ the thumbnail is **kZPX4xBq7A0/0.jpg**
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=kZPX4xBq7A0&pp=ygUHemVuZGVzaw%3D%3D" target="_blank">
-         <img src="https://img.youtube.com/vi/kZPX4xBq7A0/0.jpg" style="width:100%;">
+         <img src="https://img.youtube.com/vi/kZPX4xBq7A0/0.jpg" style="width:100%;" alt="thumbnail for the Zendesk demo video">
       </a>
 </div>
 
