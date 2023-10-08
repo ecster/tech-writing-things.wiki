@@ -1,3 +1,8 @@
+# Table of Contents
+1. [First chapter](#Heading-1)
+2. [Second chapter](#Heading-2)
+3. [Third chapter](#Heading-3)
+
 # Heading 1
 
 Here is my text
