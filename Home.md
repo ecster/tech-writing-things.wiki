@@ -20,7 +20,7 @@ The video below is watch?v=**kZPX4xBq7A0**
 the thumbnail is **kZPX4xBq7A0/0.jpg** 
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=kZPX4xBq7A0&pp=ygUHemVuZGVzaw%3D%3D">
+      <a href="https://www.youtube.com/watch?v=kZPX4xBq7A0&pp=ygUHemVuZGVzaw%3D%3D" target="_blank">
          <img src="https://img.youtube.com/vi/kZPX4xBq7A0/0.jpg" style="width:100%;">
       </a>
 </div>
