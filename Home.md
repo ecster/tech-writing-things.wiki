@@ -49,4 +49,4 @@ email me:
 
 A picture of Béla:
 
-![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+![image](https://github.com/ecster/tech-writing-things/blob/main/signal-2023-08-15-20-56-30-406.jpg)
