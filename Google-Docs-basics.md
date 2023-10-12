@@ -19,5 +19,15 @@ This is what the Google Docs main page looks like when you are editing a documen
 
 ![A screenshot of Google Docs with a document open. The document is titled Pet Resume and includes a picture of a dog and some Lorem Ipsum text surrounding it](https://github.com/ecster/tech-writing-things/blob/main/Google_docs_main_page.jpg)
 
+# How to access Google Docs?
 
+Open your web browser and access https://docs.google.com 
+
+You will be presented with a login page:
+
+![A screenshot of the Google login page, with an example email address highlighted in the E-mail address field and the Create an account option also highlighted](https://github.com/ecster/tech-writing-things/blob/main/Google_login.jpg)
+
+If you need help with logging in, you can get help with logging into your Google account here on [this link](https://support.google.com/accounts/troubleshooter/2402620?hl=en).
+
+If you don't have a Google account, you will need to create one, and [this guide explains how](https://support.google.com/accounts/answer/27441?hl=en). 
   
