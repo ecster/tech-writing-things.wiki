@@ -2,15 +2,21 @@
 
 # What is Google Docs?
 
-Google Docs is the word processing application within the Google Workspace Suite. It is a rich text editor with a wide variety of features and popular for its usability and accessibility. 
+Google Docs is the word processing application within the Google Workspace Suite. It is an online rich text editor with a wide variety of features and popular for its usability and accessibility. 
 
 This guide will help you get started and create your first document in Google Docs. 
 
 Using this guide you will learn how to 
 
 * Log in and access Google Docs
-* Create new document using a template
+* Create a new document using a template
 * Format your text and add images and a table
-* Share your file with collaborators
-* Export your file as PDF
+* Share your document with collaborators
+* Export your document as PDF
+
+This is what the Google Docs main page looks like when you are editing a document:
+
+![A screenshot of Google Docs with a document open. The document is titled Pet Resume and includes a picture of a dog and some Lorem Ipsum text surrounding it](https://github.com/ecster/tech-writing-things/blob/main/Google_docs_main_page.jpg)
+
+
   
