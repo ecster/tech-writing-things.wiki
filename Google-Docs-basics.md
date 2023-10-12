@@ -1,5 +1,5 @@
-> __Disclaimer: This is an exercise in technical writing, written by Eszter K. 
-> Eszter K. is in no way associated with Google, Alphabet or any of their subsidiaries. The information in this guide may be incorrect or incomplete.
+> _Disclaimer: This is an exercise in technical writing, written by Eszter K. 
+> Eszter K. is in no way associated with Google, Alphabet or any of their subsidiaries. The information in this guide may be incorrect or incomplete._
 
 # What is Google Docs?
 
