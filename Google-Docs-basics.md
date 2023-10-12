@@ -25,7 +25,7 @@ Open your web browser and access https://docs.google.com
 
 You will be presented with a login page:
 
-![A screenshot of the Google login page, with an example email address highlighted in the E-mail address field and the Create an account option also highlighted](https://github.com/ecster/tech-writing-things/blob/main/Google_login.jpg)
+<img src="https://github.com/ecster/tech-writing-things/blob/main/Google_login.jpg" alt="A screenshot of the Google login page" width="428" height="500">
 
 If you need help with logging in, you can get help with logging into your Google account here on [this link](https://support.google.com/accounts/troubleshooter/2402620?hl=en).
 
