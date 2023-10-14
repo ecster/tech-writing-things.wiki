@@ -29,6 +29,9 @@ You will be presented with a login page:
 <img src="https://github.com/ecster/tech-writing-things/blob/main/Google_login.jpg" alt="A screenshot of the Google login page" width="428" height="500">
 
 
+1. Type in your Google email address and click Next. 
+2. Type in your password and click Next
+
 If you need help with logging in, you can get help with logging into your Google account on [this link](https://support.google.com/accounts/troubleshooter/2402620?hl=en).
 
 If you don't have a Google account, you will need to create one, and [this guide explains how](https://support.google.com/accounts/answer/27441?hl=en). 
